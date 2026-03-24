@@ -80,9 +80,9 @@
 
     <!-- SCRIBAN RELATED -->
     <ItemGroup>
-        <PackageReference Include="Scriban" Version="5.9.0" IncludeAssets="Build" />
+        <PackageReference Include="Scriban" Version="7.0.0" IncludeAssets="Build" />
         <PackageReference Include="Microsoft.CSharp" Version="4.7.0"/>
-        <PackageReference Include="System.Threading.Tasks.Extensions" Version="4.5.4"/>
+        <PackageReference Include="System.Threading.Tasks.Extensions" Version="4.6.3"/>
     </ItemGroup>
     
     <!-- Include Scriban code templates -->
